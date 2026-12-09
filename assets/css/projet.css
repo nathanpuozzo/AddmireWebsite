@@ -37,6 +37,10 @@
 .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 40px; }
 .gallery-item { aspect-ratio: 4 / 3; border-radius: 16px; overflow: hidden; }
 
+.gallery-grid.is-portrait { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 760px; margin-left: auto; margin-right: auto; }
+.gallery-grid.is-portrait .gallery-item { aspect-ratio: 5 / 8; }
+.proj-client-logo { height: 80px; width: auto; display: block; margin: 0 0 22px; background: #fff; border-radius: 14px; padding: 8px 14px; box-shadow: 0 8px 24px -14px rgba(20, 50, 45, 0.2); }
+
 .proj-video {
   aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; margin: 8px auto 32px;
   box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.35);
